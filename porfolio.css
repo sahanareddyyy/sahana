@@ -1,0 +1,107 @@
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.7;
+  background: #eaecef;
+  color: #102aea;
+  margin: 0;
+}
+
+.container {
+  width: 88%;
+  max-width: 950px;
+  margin: 0 auto;
+  position: relative;
+}
+
+header {
+  background-color: #246afc;
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.7rem;
+}
+
+header p {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.section-img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 16px 0;
+  display: block;
+}
+
+.about {
+  background: #f5f7fa;
+  border-radius: 15px;
+  padding: 2rem;
+  color: #23263b;
+  margin-bottom: 2rem;
+}
+
+.projects {
+  background: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  color: #23263b;
+}
+
+.projects-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #f4f6fb;
+  padding: 1rem;
+  border-radius: 10px;
+  flex: 1 1 300px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.project-img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #246afc;
+  margin-bottom: 1rem;
+}
+
+footer {
+  background-color: #246afc;
+  color: #fff;
+  text-align: center;
+  padding: 28px 0 20px 0;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 500;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .projects-grid { flex-direction: column; gap: 12px; }
+  .container { width: 98%; }
+  header h1 { font-size: 2rem; }
+  section { padding: 1rem; }
+}
